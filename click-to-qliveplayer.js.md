@@ -1,6 +1,6 @@
 在BiliBili站内的网页中点击视频链接会打开[QLivePlayer](https://github.com/IsoaSFlus/QLivePlayer/)来播放。相比原版网页，此播放器更专注于观看体验，在保持在线播放、弹幕显示时，提供了更快的加载、更低的占用、清爽的界面和对硬件解码的良好支持，与mpv无缝集成。
 
-其官方仓库中的提供了脚本`open-with-qliveplayer.user.js`，此脚本与原版区别：
+其官方仓库中的提供了脚本[`open-with-qliveplayer.user.js`](https://github.com/IsoaSFlus/QLivePlayer/blob/master/misc/open-with-qliveplayer.user.js)，此脚本与原版区别：
 
 - 原版需按下`Alt-Q`然后动一下鼠标以打开指向的链接；此脚本则拦截了单击，您仍可使用右键菜单来打开网页版。
 
