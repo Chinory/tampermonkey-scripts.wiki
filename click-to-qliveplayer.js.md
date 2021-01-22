@@ -1,4 +1,4 @@
-在BiliBili站内的网页中点击视频链接会打开[QLivePlayer](https://github.com/IsoaSFlus/QLivePlayer/)来播放。相比原版网页，此播放器更专注于观看体验，在保持在线播放、弹幕显示时，提供了更快的加载、更低的占用、清爽的界面和对硬件解码的良好支持，与mpv无缝集成。
+在支持的视频站内的网页中点击视频链接会打开[QLivePlayer](https://github.com/IsoaSFlus/QLivePlayer/)来播放。相比原版网页，此播放器更专注于观看体验，在保持在线播放、弹幕显示时，提供了更快的加载、更低的占用、清爽的界面和对硬件解码的良好支持，与mpv无缝集成。
 
 其官方仓库中的提供了脚本[`open-with-qliveplayer.user.js`](https://github.com/IsoaSFlus/QLivePlayer/blob/master/misc/open-with-qliveplayer.user.js)，此脚本与原版区别：
 
@@ -16,14 +16,12 @@
 
 - 改进代码质量、优化性能。
 
+**目前支持站点及下载链接：**
+- [BiliBili](https://github.com/Chinory/tampermonkey-scripts/raw/main/click-to-qliveplayer-bilibili.js)
+- [Douyu](https://github.com/Chinory/tampermonkey-scripts/raw/main/click-to-qliveplayer-douyu.js)
+- [Huya](https://github.com/Chinory/tampermonkey-scripts/raw/main/click-to-qliveplayer-huya.js)
+- [Twitch](https://github.com/Chinory/tampermonkey-scripts/raw/main/click-to-qliveplayer-twitch.js)
+
 **TODO:**
 
 - 设计仅用鼠标的方法来打开当前页面，可能是上下文菜单
-
-**Source:**
-
-https://github.com/Chinory/tampermonkey-scripts/blob/main/click-to-qliveplayer.js
-
-**Download:**
-
-https://github.com/Chinory/tampermonkey-scripts/raw/main/click-to-qliveplayer.js
