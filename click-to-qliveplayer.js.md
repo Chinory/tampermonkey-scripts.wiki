@@ -19,3 +19,11 @@
 **TODO:**
 
 - 设计仅用鼠标的方法来打开当前页面，可能是上下文菜单
+
+**Source:**
+
+https://github.com/Chinory/tampermonkey-scripts/blob/main/click-to-qliveplayer.js
+
+**Download:**
+
+https://github.com/Chinory/tampermonkey-scripts/raw/main/click-to-qliveplayer.js
