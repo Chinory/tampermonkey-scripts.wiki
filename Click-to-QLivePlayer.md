@@ -17,7 +17,7 @@
 - 改进代码质量、优化性能。
 
 
-**目前支持的站点及脚本下载链接：**
+**目前已适配的站点及脚本下载链接：**
 - [BiliBili](https://github.com/Chinory/tampermonkey-scripts/raw/main/click-to-qliveplayer-bilibili.js)
 - [Douyu](https://github.com/Chinory/tampermonkey-scripts/raw/main/click-to-qliveplayer-douyu.js)
 - [Huya](https://github.com/Chinory/tampermonkey-scripts/raw/main/click-to-qliveplayer-huya.js)
