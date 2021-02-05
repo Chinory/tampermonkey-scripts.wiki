@@ -23,3 +23,6 @@
 - [Huya](https://github.com/Chinory/tampermonkey-scripts/raw/main/click-to-qliveplayer-huya.js)
 - [Twitch](https://github.com/Chinory/tampermonkey-scripts/raw/main/click-to-qliveplayer-twitch.js)
 
+**已知问题：**
+
+- 在哔哩哔哩播放网页点击右侧“相关推荐”时虽能感知到并打开外部播放器，但未能拦截其原行为，即在网页中开始播放那个视频。目前不知道该怎么修
